@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oddline — Privacy Policy</title>
+  <style>
+    :root { --bg: #0b0e14; --surface: #131822; --fg: #f2f5f9; --muted: #94a0b2; --accent: #5ca9e6; --line: #232c3c; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f5f7fa; --surface: #ffffff; --fg: #11161d; --muted: #546070; --accent: #1b4965; --line: #dfe5ec; }
+    }
+    body { margin: 0; padding: 40px 20px 80px; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; line-height: 1.65; }
+    main { max-width: 720px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 36px; }
+    h1, h2 { font-family: "New York", Georgia, serif; margin-top: 0; }
+    h2 { margin-top: 28px; font-size: 1.18rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; font-size: 0.9rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">Privacy (EN)</a>
+      <a href="privacy-tr.html">Gizlilik (TR)</a>
+      <a href="terms.html">Terms (EN)</a>
+      <a href="terms-tr.html">Koşullar (TR)</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: November 29, 2026 &bull; Oddline (<code>com.cenkgundev.oddline</code>)</p>
+    <p><strong>Oddline</strong> is an independent, read-only prediction-market research app for iOS and iPadOS developed by Cenk Gun. We built Oddline without accounts, tracking, or data collection.</p>
+
+    <h2>1. Data We Do Not Collect</h2>
+    <ul>
+      <li>Oddline does <strong>not</strong> require registration, sign-in, email, or phone verification.</li>
+      <li>Oddline does <strong>not</strong> collect personal identifiers, location, contacts, financial credentials, or cryptocurrency private keys.</li>
+      <li>Oddline includes <strong>no</strong> third-party ad networks, analytics trackers, or cross-app tracking (<code>NSPrivacyTracking = false</code>).</li>
+    </ul>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>Your followed public market IDs, public wallet addresses, and display filters are stored strictly on your device in Apple's standard <code>UserDefaults</code> and App Group container (<code>group.com.cenkgundev.oddline</code>) to power your Home Screen and Lock Screen widgets.</p>
+
+    <h2>3. Public Market Data Requests</h2>
+    <p>To display live probabilities, order tape, and historical price charts, Oddline makes standard read-only HTTPS GET requests to public market data endpoints. No personal user data is sent with these requests.</p>
+
+    <h2>4. Subscriptions &amp; Billing (Apple StoreKit)</h2>
+    <p>Optional Oddline Pro subscriptions are processed exclusively by Apple via StoreKit 2. We never access or store your payment card details or Apple Account information.</p>
+
+    <h2>5. Age Requirement &amp; Contact</h2>
+    <p>Oddline is intended for users aged 17+ for informational research. Contact: <a href="mailto:support@melyro.app">support@melyro.app</a>.</p>
+  </main>
+</body>
+</html>

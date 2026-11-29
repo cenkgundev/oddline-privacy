@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oddline — Gizlilik Politikası</title>
+  <style>
+    :root { --bg: #0b0e14; --surface: #131822; --fg: #f2f5f9; --muted: #94a0b2; --accent: #5ca9e6; --line: #232c3c; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f5f7fa; --surface: #ffffff; --fg: #11161d; --muted: #546070; --accent: #1b4965; --line: #dfe5ec; }
+    }
+    body { margin: 0; padding: 40px 20px 80px; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; line-height: 1.65; }
+    main { max-width: 720px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 36px; }
+    h1, h2 { font-family: "New York", Georgia, serif; margin-top: 0; }
+    h2 { margin-top: 28px; font-size: 1.18rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; font-size: 0.9rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">Privacy (EN)</a>
+      <a href="privacy-tr.html">Gizlilik (TR)</a>
+      <a href="terms.html">Terms (EN)</a>
+      <a href="terms-tr.html">Koşullar (TR)</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <h1>Gizlilik Politikası</h1>
+    <p class="meta">Yürürlük Tarihi: 29 Kasım 2026 &bull; Oddline (<code>com.cenkgundev.oddline</code>)</p>
+    <p><strong>Oddline</strong>, Cenk Gun tarafından geliştirilen, yalnızca okuma (read-only) odaklı bağımsız bir tahmin piyasası araştırma uygulamasıdır. Uygulama, varsayılan gizlilik ilkesiyle tasarlanmıştır.</p>
+
+    <h2>1. Toplanmayan Veriler</h2>
+    <ul>
+      <li>Oddline hesap oluşturma, giriş yapma, e-posta veya telefon numarası <strong>istemez</strong>.</li>
+      <li>Kişisel kimlik bilgileri, konum, rehber, banka/kart bilgileri veya kripto özel anahtarları <strong>toplanmaz</strong>.</li>
+      <li>Üçüncü parti reklam SDK'sı, davranışsal izleme veya uygulamalar arası takip (<code>NSPrivacyTracking = false</code>) <strong>yoktur</strong>.</li>
+    </ul>
+
+    <h2>2. Cihaz İçi Yerel Saklama</h2>
+    <p>Takip ettiğiniz açık piyasa ve cüzdan seçimleri ile filtre tercihleriniz yalnızca cihazınızda, Home/Lock Screen widget'larını güncellemek amacıyla Apple'ın standart <code>UserDefaults</code> ve App Group alanında saklanır.</p>
+
+    <h2>3. Açık Piyasa Veri İstekleri</h2>
+    <p>Canlı olasılıkları, işlem akışını ve fiyat grafiklerini göstermek için herkese açık veri uç noktalarına salt-okunur HTTPS GET istekleri yapılır. Bu isteklere kişisel kullanıcı verisi eklenmez.</p>
+
+    <h2>4. Abonelikler ve Ödemeler (Apple StoreKit)</h2>
+    <p>İsteğe bağlı Oddline Pro abonelikleri tamamen Apple StoreKit 2 üzerinden Apple tarafından işlenir. Ödeme bilgileriniz geliştiriciyle paylaşılmaz.</p>
+
+    <h2>5. Yaş Sınırı ve İletişim</h2>
+    <p>Oddline yalnızca 17+ yaş grubu için bilgilendirme ve araştırma amaçlıdır. İletişim: <a href="mailto:support@melyro.app">support@melyro.app</a>.</p>
+  </main>
+</body>
+</html>
